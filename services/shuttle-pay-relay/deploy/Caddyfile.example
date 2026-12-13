@@ -1,0 +1,6 @@
+# 替换域名：可用自有域名（如 pay.yourdomain.com）
+# 或免买域名方案：将公网 IP 1.2.3.4 写成 1-2-3-4.sslip.io（需开放 80/443 端口）
+pay.example.com {
+    encode gzip
+    reverse_proxy 127.0.0.1:8787
+}

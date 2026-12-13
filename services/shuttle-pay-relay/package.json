@@ -1,0 +1,14 @@
+{
+  "name": "shuttle-pay-relay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency HTTPS payment handoff relay for BUCM ShuttleSeat iOS app",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test.mjs"
+  }
+}

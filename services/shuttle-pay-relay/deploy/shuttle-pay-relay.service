@@ -1,0 +1,17 @@
+[Unit]
+Description=BUCM ShuttleSeat Payment Handoff Relay
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=__INSTALL_DIR__
+ExecStart=__NODE_BIN__ __INSTALL_DIR__/server.mjs
+Restart=always
+RestartSec=3
+Environment=NODE_ENV=production
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
