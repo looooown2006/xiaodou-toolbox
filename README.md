@@ -10,9 +10,14 @@
 
 ## 快速部署（交给小豆执行）
 
+本仓库为**公开库**，直接把 [`docs/XIAODOU_PROMPT.md`](docs/XIAODOU_PROMPT.md) 中的提示词复制发给云服务器上的「小豆」即可全自动完成部署、HTTPS 反代与验收。
+
+手动等价命令：
+
 ```bash
 git clone https://github.com/looooown2006/xiaodou-toolbox.git ~/xiaodou-toolbox
 cd ~/xiaodou-toolbox/services/shuttle-pay-relay
+bash deploy/setup-all.sh
 ```
 
-详细配置、HTTPS 反代（Caddy / Nginx）与校验步骤见 `services/shuttle-pay-relay/README.md`。
+详细配置、HTTPS 反代（Caddy / Nginx）与验收步骤见 `services/shuttle-pay-relay/README.md`。
