@@ -28,3 +28,23 @@
    - 【访问密钥 RELAY_SECRET】
    - 公网 /health 和 /ping 验收结果
 ```
+
+---
+
+## 方案 B：小豆托管容器（无公网 80/443 入站，改用 `cloudflared` 出站穿透测试）
+
+```text
+请帮我在当前容器里改用 Cloudflare Quick Tunnel 出站穿透测试 shuttle-pay-relay：
+
+1. 更新公开仓库：
+   cd ~/xiaodou-toolbox && git pull --ff-only
+
+2. 执行容器穿透脚本（无需 root，会自动下载 cloudflared 并用 HTTP/2 打出站隧道，同时轮换新密钥）：
+   cd ~/xiaodou-toolbox/services/shuttle-pay-relay
+   ROTATE_SECRET=1 bash deploy/setup-tunnel.sh
+
+3. 完成后请用纯文本（不要转短链）回复我：
+   - 公网 HTTPS 地址（完整 https://xxx.trycloudflare.com）
+   - 新 RELAY_SECRET
+   - 本地和公网验收输出
+```
